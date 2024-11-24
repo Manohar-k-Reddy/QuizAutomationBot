@@ -1,3 +1,5 @@
+# © 2024 [Manohar.k]. All rights reserved.
+# GitHub Repository: [https://github.com/manohar1404/QuizAutomationBot/]
 import os
 import time
 from selenium import webdriver
